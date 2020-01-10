@@ -1,5 +1,17 @@
 Catalina refuses to run unsigned binaries by default, which affects workflows written in languages like Go or Swift.
 
+I am aware of two possible solutions (though can't confirm either, as I have no intention of installing Catalina until it's fixed).
+
+
+## All workflows at once
+
+@baa76 [suggests that adding Alfred to "Developer Tools" will stop Catalina griping about unsigned binaries](https://github.com/deanishe/alfred-sublime-text/issues/20#issuecomment-549022775):
+
+![](https://camo.githubusercontent.com/b55fc11fea93412751925c0bf23d4d8fabeade6d/68747470733a2f2f636f6e74656e742e696e766973696f6e6369632e636f6d2f723232393439312f6d6f6e74686c795f323031395f31312f696d6167652e706e672e34336561656162616332326136376461626234386439366534313961393431612e706e67 "")
+
+
+### Individual workflows
+
 @jefftriplett posted [a solution here](https://github.com/deanishe/alfred-sublime-text/issues/20#issuecomment-539578934):
 
 1. System Preferences >> Security & Privacy >> General
