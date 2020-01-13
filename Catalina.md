@@ -14,9 +14,9 @@ I am aware of two possible solutions (though can't confirm either, as I have no 
 
 Apparently the "right-click and open" method for unsigned applications also works with binaries:
 
-1. Right-click on the workflow in Alfred Preferences and choose "Open in Finder"
+1. Right-click on the workflow in Alfred Preferences and choose "Open in Finder"  
    ![Workflow context menu in Alfred Preferences](https://raw.githubusercontent.com/deanishe/awgo/master/images/alfred-preferences.png)
-2. In Finder, right-click on the binary and choose "Open":
+2. In Finder, right-click on the binary and choose "Open":  
    ![Finder context menu with Open selected](https://raw.githubusercontent.com/deanishe/awgo/master/images/open-popup.png)
 3. Allow the workflow binary to run in the resulting dialog
 
