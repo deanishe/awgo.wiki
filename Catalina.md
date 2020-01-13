@@ -23,8 +23,7 @@ Apparently the "right-click and open" method for unsigned applications also work
 Note: Finder will probably try to run the binary in Terminal.app and it will throw an error. This is expected.
 
 
-### Alternative method
-
+### Alternative method
 
 @jefftriplett posted [a solution here](https://github.com/deanishe/alfred-sublime-text/issues/20#issuecomment-539578934):
 
