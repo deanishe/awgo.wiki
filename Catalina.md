@@ -1,18 +1,26 @@
 Catalina refuses to run unsigned binaries by default, which affects workflows written in languages like Go or Swift.
 
-I am aware of two possible solutions (though can't confirm either, as I have no intention of installing Catalina until it's fixed).
+There are a few ways to allow such programs to run.
 
 
 ## All workflows at once
 
-@baa76 [suggests that adding Alfred to "Developer Tools" will stop Catalina griping about unsigned binaries](https://github.com/deanishe/alfred-sublime-text/issues/20#issuecomment-549022775) (**Note:** you may not have the "Developer Tools" list if you don't have Xcode installed):
+Adding Alfred to "Developer Tools" will stop Catalina griping about unsigned workflow binaries. **Note:** you may not have the "Developer Tools" list if you don't have Xcode installed. (Thanks to @baa76):
 
 ![](https://camo.githubusercontent.com/b55fc11fea93412751925c0bf23d4d8fabeade6d/68747470733a2f2f636f6e74656e742e696e766973696f6e6369632e636f6d2f723232393439312f6d6f6e74686c795f323031395f31312f696d6167652e706e672e34336561656162616332326136376461626234386439366534313961393431612e706e67 "")
 
 
 ## Individual workflows
 
-Apparently the "right-click and open" method for unsigned applications also works with binaries:
+1. Open System Preferences > Security & Privacy > General
+2. Click the :lock: to allow changes
+3. Run the workflow in Alfred. When you get the dialog saying the binary cannot be verified, click "Cancel"
+4. In System Preferences, you should now see an "Allow `<binary-name>`" option
+5. Click "Allow" and the workflow should now work
+
+### Alternative method
+
+The "right-click and open" method for unsigned applications also works with binaries:
 
 1. Right-click on the workflow in Alfred Preferences and choose "Open in Finder"  
    ![Workflow context menu in Alfred Preferences](https://raw.githubusercontent.com/deanishe/awgo/master/images/alfred-preferences.png)
@@ -21,12 +29,3 @@ Apparently the "right-click and open" method for unsigned applications also work
 3. Allow the workflow binary to run in the resulting dialog
 
 Note: Finder will probably try to run the binary in Terminal.app and it will throw an error. This is expected.
-
-
-### Alternative method
-
-1. Open System Preferences > Security & Privacy > General
-2. Click the :lock: to allow changes
-3. Run the workflow in Alfred. When you get the dialog saying the binary cannot be verified, click "Cancel"
-4. In System Preferences, you should now see an "Allow `<binary-name>`" option
-5. Click "Allow" and the workflow should now work
