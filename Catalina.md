@@ -5,7 +5,7 @@ There are a few ways to allow such programs to run.
 
 ## All workflows at once
 
-Adding Alfred to "Developer Tools" will stop Catalina griping about unsigned workflow binaries. **Note:** you may not have the "Developer Tools" list if you don't have Xcode installed. (Thanks to @baa76):
+Adding Alfred to "Developer Tools" will stop Catalina griping about unsigned workflow binaries. **Note:** you may not have the "Developer Tools" list if you don't have Xcode installed. (Thanks to [@baa76](https://github.com/deanishe/alfred-sublime-text/issues/20#issuecomment-549022775)):
 
 ![](https://camo.githubusercontent.com/b55fc11fea93412751925c0bf23d4d8fabeade6d/68747470733a2f2f636f6e74656e742e696e766973696f6e6369632e636f6d2f723232393439312f6d6f6e74686c795f323031395f31312f696d6167652e706e672e34336561656162616332326136376461626234386439366534313961393431612e706e67 "")
 
